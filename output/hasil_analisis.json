@@ -1,0 +1,106 @@
+{
+  "source_file": "data\\data_antrean_kasir.csv",
+  "column": "durasi_detik",
+  "descriptive": {
+    "n": 40,
+    "min": 66.0,
+    "q1": 98.25,
+    "median": 115.0,
+    "q3": 130.5,
+    "max": 165.0,
+    "iqr": 32.25,
+    "mean": 114.9,
+    "variance": 592.3487179487179,
+    "std_dev": 24.338215175906345,
+    "cv_percent": 21.18208457433102
+  },
+  "normality": {
+    "test": "Shapiro-Wilk",
+    "statistic": 0.9894516428591315,
+    "p_value": 0.9671835831777491,
+    "alpha": 0.05,
+    "is_normal": true,
+    "skewness": 0.03146843056044921,
+    "excess_kurtosis": -0.5736222510130391
+  },
+  "confidence_intervals": {
+    "90%": {
+      "mean": {
+        "confidence": 0.9,
+        "alpha": 0.09999999999999998,
+        "df": 39,
+        "point_estimate": 114.9,
+        "std_error": 3.8482097069569825,
+        "t_critical": 1.6848751217112248,
+        "margin_of_error": 6.483752798379463,
+        "lower": 108.41624720162054,
+        "upper": 121.38375279837948
+      },
+      "variance": {
+        "confidence": 0.9,
+        "alpha": 0.09999999999999998,
+        "df": 39,
+        "point_estimate_var": 592.3487179487179,
+        "point_estimate_std": 24.338215175906345,
+        "chi2_left": 25.69539039957478,
+        "chi2_right": 54.572227758941736,
+        "var_lower": 423.3215492327921,
+        "var_upper": 899.0561980479696,
+        "std_lower": 20.574779445544298,
+        "std_upper": 29.984265841403715
+      }
+    },
+    "95%": {
+      "mean": {
+        "confidence": 0.95,
+        "alpha": 0.050000000000000044,
+        "df": 39,
+        "point_estimate": 114.9,
+        "std_error": 3.8482097069569825,
+        "t_critical": 2.022690920036761,
+        "margin_of_error": 7.783738832659213,
+        "lower": 107.1162611673408,
+        "upper": 122.68373883265922
+      },
+      "variance": {
+        "confidence": 0.95,
+        "alpha": 0.050000000000000044,
+        "df": 39,
+        "point_estimate_var": 592.3487179487179,
+        "point_estimate_std": 24.338215175906345,
+        "chi2_left": 23.654324557593025,
+        "chi2_right": 58.12005973468633,
+        "var_lower": 397.48066511729434,
+        "var_upper": 976.6332555280848,
+        "std_lower": 19.936917141757256,
+        "std_upper": 31.25113206794411
+      }
+    },
+    "99%": {
+      "mean": {
+        "confidence": 0.99,
+        "alpha": 0.010000000000000009,
+        "df": 39,
+        "point_estimate": 114.9,
+        "std_error": 3.8482097069569825,
+        "t_critical": 2.707913183517662,
+        "margin_of_error": 10.420617798409452,
+        "lower": 104.47938220159055,
+        "upper": 125.32061779840946
+      },
+      "variance": {
+        "confidence": 0.99,
+        "alpha": 0.010000000000000009,
+        "df": 39,
+        "point_estimate_var": 592.3487179487179,
+        "point_estimate_std": 24.338215175906345,
+        "chi2_left": 19.99586787495632,
+        "chi2_right": 65.47557090346805,
+        "var_lower": 352.8277750194672,
+        "var_upper": 1155.318696065872,
+        "std_lower": 18.783710363489615,
+        "std_upper": 33.98997934782944
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+no,waktu_mulai,waktu_selesai,durasi_detik,metode_bayar,catatan
+1,11:32:10,11:34:05,115,QRIS,1 paket makan
+2,11:35:00,11:36:28,88,Tunai,1 menu + minum
+3,11:37:12,11:39:42,150,QRIS,2 paket makan
+4,11:40:05,11:41:47,102,Debit,1 paket makan
+5,11:42:20,11:44:25,125,QRIS,1 paket + tambahan
+6,11:45:10,11:46:24,74,QRIS,minuman saja
+7,11:47:00,11:49:18,138,Tunai,2 paket makan
+8,11:50:15,11:52:07,112,QRIS,1 paket makan
+9,11:53:02,11:55:47,165,Debit,3 paket makan
+10,11:56:30,11:58:05,95,QRIS,1 paket makan
+11,11:58:50,12:00:54,124,Tunai,1 paket + es krim
+12,12:01:30,12:03:40,130,QRIS,2 paket makan
+13,12:04:15,12:05:38,83,QRIS,1 paket makan
+14,12:06:10,12:08:02,112,Tunai,1 paket makan
+15,12:08:45,12:11:13,148,QRIS,2 paket + snack
+16,12:12:00,12:13:39,99,Debit,1 paket makan
+17,12:14:20,12:16:08,108,QRIS,1 paket makan
+18,12:16:55,12:18:10,75,QRIS,snack + minum
+19,12:19:00,12:21:16,136,Tunai,2 paket makan
+20,12:22:10,12:24:05,115,QRIS,1 paket makan
+21,12:24:50,12:27:28,158,Debit,3 paket makan
+22,12:28:05,12:29:47,102,QRIS,1 paket makan
+23,12:30:25,12:32:18,113,QRIS,1 paket makan
+24,12:33:00,12:34:28,88,Tunai,1 paket makan
+25,12:35:15,12:37:24,129,QRIS,2 paket makan
+26,12:38:00,12:39:58,118,QRIS,1 paket + tambahan
+27,12:40:30,12:41:36,66,QRIS,minum + kentang
+28,12:42:10,12:44:34,144,Debit,2 paket makan
+29,12:45:05,12:46:49,104,QRIS,1 paket makan
+30,12:47:30,12:49:25,115,Tunai,1 paket makan
+31,12:50:10,12:52:42,152,QRIS,2 paket + snack
+32,12:53:20,12:54:52,92,QRIS,1 paket makan
+33,12:55:35,12:57:33,118,Tunai,1 paket + tambahan
+34,12:58:15,13:00:22,127,QRIS,2 paket makan
+35,13:01:00,13:02:21,81,QRIS,1 menu hemat
+36,13:03:10,13:05:13,123,Debit,1 paket + minum
+37,13:06:00,13:08:20,140,QRIS,2 paket makan
+38,13:09:05,13:10:49,104,Tunai,1 paket makan
+39,13:11:30,13:13:06,96,QRIS,1 paket makan
+40,13:14:00,13:16:12,132,QRIS,2 paket makan
